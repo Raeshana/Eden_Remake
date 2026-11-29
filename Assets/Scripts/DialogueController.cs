@@ -32,6 +32,7 @@ public class DialogueController : MonoBehaviour
 
         curr_line = 0;
         dialogue[curr_line].speaker_line = 0; 
+        PlayLine();
     }
 
     // Update is called once per frame
@@ -46,30 +47,33 @@ public class DialogueController : MonoBehaviour
 
     void PlayLine()
     {
-        // soundManager.Playsfx(soundManager.typing);
         int line_num = dialogue[curr_line].speaker_line;
-        text.text = dialogue[curr_line].lines[line_num];
-        speaker.text = dialogue[curr_line].speaker;
-
-        // same value (just easier to read)
-        dialogue[curr_line].speaker_line++;
-        line_num++;
 
         if (line_num >= dialogue[curr_line].lines.Length) {
             // Debug.Log("dialogue[curr_line].lines.Length: " + dialogue[curr_line].lines.Length);
-            dialogue[curr_line].speaker_line = 0;
             curr_line++;
+
+            if (curr_line >= dialogue.Length) {
+                // Debug.Log("dialogue.Length: " + dialogue.Length);
+                if (SceneManager.GetActiveScene().buildIndex == 2) {
+                    sceneController.SkipButton();
+                }
+                else
+                {
+                    sceneController.LoadMainMenu();
+                }
+                return;
+            }
+
+            dialogue[curr_line].speaker_line = 0;
+            line_num = 0;
         }
 
-        if (curr_line >= dialogue.Length) {
-            // Debug.Log("dialogue.Length: " + dialogue.Length);
-            if (SceneManager.GetActiveScene().buildIndex == 2) {
-                sceneController.SkipButton();
-            }
-            else
-            {
-                sceneController.LoadMainMenu();
-            }
-        }
+        // populate
+        text.text = dialogue[curr_line].lines[line_num];
+        speaker.text = dialogue[curr_line].speaker;
+
+        // increment
+        dialogue[curr_line].speaker_line++;
     }
 }

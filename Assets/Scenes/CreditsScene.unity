@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 76a1af063b1de7d47aa5f9637edb4ddc, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -267,9 +267,29 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4192924246322582493, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4508672971438132304, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
       propertyPath: m_Name
       value: CreditsUI
+      objectReference: {fileID: 0}
+    - target: {fileID: 4508672971438132304, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4805470744895588976, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493873439210305729, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5601757116256196496, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6866079858107067581, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
       propertyPath: m_Pivot.x
@@ -350,6 +370,10 @@ PrefabInstance:
     - target: {fileID: 6866079858107067581, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7402367691227290899, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

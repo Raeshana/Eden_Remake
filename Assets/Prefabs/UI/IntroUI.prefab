@@ -91,6 +91,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: IntroUI
       objectReference: {fileID: 0}
+    - target: {fileID: 4805470744895588976, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6564969293696212538, guid: 3be6a4ae3cbba9e499a51fa3411ab733, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0.5
@@ -313,7 +317,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8900658451549976603, guid: e5d0c52f58ed455429293929f9334e58, type: 3}
       propertyPath: m_SizeDelta.y
-      value: -350
+      value: -300
       objectReference: {fileID: 0}
     - target: {fileID: 8900658451549976603, guid: e5d0c52f58ed455429293929f9334e58, type: 3}
       propertyPath: m_LocalScale.x
@@ -361,7 +365,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8900658451549976603, guid: e5d0c52f58ed455429293929f9334e58, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -25
+      value: -50
       objectReference: {fileID: 0}
     - target: {fileID: 8900658451549976603, guid: e5d0c52f58ed455429293929f9334e58, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
