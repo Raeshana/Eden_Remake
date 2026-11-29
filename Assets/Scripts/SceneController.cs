@@ -22,8 +22,10 @@ public class SceneController : MonoBehaviour
             QuitButton();
         }
 
-        // Press Space to start
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        // Press Space to start 
+        // Only on MainMenu
+        if (SceneManager.GetActiveScene().buildIndex == 0 &&
+            Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             PlayButton();
         }
@@ -52,6 +54,12 @@ public class SceneController : MonoBehaviour
     {
         PlaySound();
         SceneManager.LoadScene(0);
+    }
+
+    public void SkipButton()
+    {
+        PlaySound();
+        SceneManager.LoadScene(3);
     }
 
     private void PlaySound()
