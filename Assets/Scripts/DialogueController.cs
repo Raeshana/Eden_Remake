@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class DialogueController : MonoBehaviour
 {
@@ -17,7 +18,6 @@ public class DialogueController : MonoBehaviour
     }
 
     [SerializeField] TMP_Text text;
-    [SerializeField] string[] lines;
     [SerializeField] TMP_Text speaker;
     [SerializeField] SceneController sceneController;
     private SoundManager soundManager;
@@ -63,7 +63,13 @@ public class DialogueController : MonoBehaviour
 
         if (curr_line >= dialogue.Length) {
             // Debug.Log("dialogue.Length: " + dialogue.Length);
-            sceneController.SkipButton();
+            if (SceneManager.GetActiveScene().buildIndex == 2) {
+                sceneController.SkipButton();
+            }
+            else
+            {
+                sceneController.LoadMainMenu();
+            }
         }
     }
 }

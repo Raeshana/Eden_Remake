@@ -68,8 +68,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7a866b7c1603704439735663adfa3a38, type: 2}
+  m_sharedMaterial: {fileID: 4221171456028346895, guid: 7a866b7c1603704439735663adfa3a38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -151,33 +151,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogueController
   text: {fileID: 7663119016943744614}
-  lines:
-  - Check check. This is ground control.
-  - Ground control to Major Tom.
-  - Can you hear me? Over.
-  - Uhhhhh.
-  - This is Major Tom. Copy. Over.
-  - Oh good!
-  - Contact has been made with Major Tom! Over.
-  - '*cheering in the background*'
-  - Did something happen? Over.
-  - Major Tom, listen.
-  - ' You''ve crash-landed on a weird asteroid and...'
-  - There's no way to recover you buuuuutttt...
-  - ...we were able to connect Navee to your console.
-  - She can help you use the small-item teleporter.
-  - If you find anything cool up there and send it back to Earth, I'm sure you can
-    get some money for it.
-  - Use that to make yourself comfortable up there!
-  - Over.
-  - I've...?
-  - Huh?
-  - Huuuuhhhhhh?
-  - Make myself comfortable?????
-  - Ground Control, what do you MEAN????????
-  - WHO EVEN IS NAVEE??????????
-  - Over.
-  - '*static*'
   speaker: {fileID: 7899920247060460892}
   sceneController: {fileID: 0}
   dialogue:
@@ -302,8 +275,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: NAME
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 7a866b7c1603704439735663adfa3a38, type: 2}
+  m_sharedMaterial: {fileID: 4221171456028346895, guid: 7a866b7c1603704439735663adfa3a38, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
