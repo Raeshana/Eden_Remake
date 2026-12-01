@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8709574229792375568}
   - component: {fileID: 961381651497061415}
   m_Layer: 0
-  m_Name: GameObject
+  m_Name: Sparkles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4925,7 +4925,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 7.58e-43, y: 0, z: 0, w: 1.4043558e-37}
+  m_BoundingSphereOverride: {x: 6.29e-43, y: 1.39e-43, z: 0, w: -1.1867989e-37}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
@@ -5037,6 +5037,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DeerInteractable
   deerMesh: {fileID: 3094035738286961620}
   currentState: 0
+  sparkles: {fileID: 8709574229792375568}
 --- !u!114 &7209871933940746749
 MonoBehaviour:
   m_ObjectHideFlags: 0
