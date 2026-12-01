@@ -16,7 +16,7 @@ public class MoneyController : MonoBehaviour
     {
         // Get moneyC
         // The player starts with $100
-        playerMoney = 100;
+        playerMoney = 500;
     }
 
     /// <summary>
