@@ -5,11 +5,11 @@ using UnityEngine.SceneManagement;
 public class HungerStat : Stat
 {
     private Color currColour;
-    
+
     void Start()
     {
         statSlider = GameObject.FindWithTag("HungerSlider").GetComponent<Slider>();
-        InitializeStat();   
+        InitializeStat(); 
     }
 
     void Update()
