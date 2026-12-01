@@ -13,12 +13,6 @@ public class ShopItem : ScriptableObject
     [Tooltip("Gameobject contianing item's mesh")]
     public GameObject itemGO;
 
-    [Tooltip("Transform for item instantiation")]
-    public Transform itemPosition;
-
-    [Tooltip("Temp hidden mesh")]
-    public string itemLayer;
-
     [Tooltip("Cost of the item")]
     public float itemCost;
 
@@ -31,6 +25,6 @@ public class ShopItem : ScriptableObject
     [Tooltip("Additive by which food saturation increases")]
     public float saturationModifier;
 
-    [Tooltip("Additive by which satisfaction increases")]
-    public float satisfactionModifier;
+    // [Tooltip("Additive by which satisfaction increases")]
+    // public float satisfactionModifier;
 }

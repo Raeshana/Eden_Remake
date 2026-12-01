@@ -10,6 +10,7 @@ public class TanningRackInteractable : MonoBehaviour, IInteractable
     private string text;
     private SoundManager soundManager;
     // private DeerManager deerManager;
+    [SerializeField] ParticleSystem coins;
 
     void Awake()
     {
@@ -58,5 +59,7 @@ public class TanningRackInteractable : MonoBehaviour, IInteractable
         Destroy(playerMovement.deerGO); // would no longer exist
         //sfx
         soundManager.Playsfx(soundManager.sold);
+        // vfx
+        coins.Play();
     }
 }

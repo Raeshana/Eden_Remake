@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class HungerStat : Stat
 {
+    private Color currColour;
+    
     void Start()
     {
         statSlider = GameObject.FindWithTag("HungerSlider").GetComponent<Slider>();
@@ -16,5 +18,6 @@ public class HungerStat : Stat
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex+1);
         }
+
     }
 }

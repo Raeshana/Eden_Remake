@@ -10,13 +10,7 @@ public class MoneyController : MonoBehaviour
 
     void Awake()
     {
-    }
-
-    void Start()
-    {
-        // Get moneyC
-        // The player starts with $100
-        playerMoney = 500;
+        moneyText.text = "" + playerMoney;
     }
 
     /// <summary>

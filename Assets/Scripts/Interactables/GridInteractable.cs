@@ -13,7 +13,7 @@ public class GridInteractable : MonoBehaviour, IInteractable
     public Grid grid;
     private state currState;
 
-    private ShopController shopController;
+    [SerializeField] ShopController shopController;
     
     void Awake()
     {
