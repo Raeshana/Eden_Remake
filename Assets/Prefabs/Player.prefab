@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 1118639923895078967}
   - component: {fileID: 8743021875863548562}
   - component: {fileID: 7548133927200237911}
-  - component: {fileID: 8502563387168424981}
   - component: {fileID: 5629013082608652182}
   - component: {fileID: 2664771080362744203}
   - component: {fileID: 7516415818849306685}
@@ -99,27 +98,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8502563387168424981
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 373911611233430409}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &5629013082608652182
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -191,8 +169,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   isDraggingDeer: 0
   deerGO: {fileID: 0}
-  moveSpeed: 10
+  moveSpeed: 30
   hand: {fileID: 3781368426778843503}
+  shopController: {fileID: 0}
 --- !u!114 &8033343147367934562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -231,6 +210,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3030557727445417384}
   - component: {fileID: 8819448450692444114}
+  - component: {fileID: 4059941784321681722}
   m_Layer: 0
   m_Name: Collider
   m_TagString: Untagged
@@ -274,6 +254,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 5, y: 13.06, z: 5}
   m_Center: {x: 0, y: -4.29, z: 0}
+--- !u!114 &4059941784321681722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 781364173866131772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3849694728c1eec47ae7b309f6d41d45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &2797757755210294104
 GameObject:
   m_ObjectHideFlags: 0
@@ -419,7 +411,7 @@ MonoBehaviour:
   raycastLayers:
     serializedVersion: 2
     m_Bits: 128
-  canInteract: 0
+  shopController: {fileID: 0}
 --- !u!81 &1545150042649741503
 AudioListener:
   m_ObjectHideFlags: 0
@@ -537,7 +529,15 @@ PrefabInstance:
     - {fileID: 6188543286914436473, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
     - {fileID: 6533016612351848539, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
     - {fileID: 5853488182053798658, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4445698219020589632, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 6227260381212210580, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 4868044762824319028, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 8108226557300628289, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 4945560190915232751, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 8234201363670669959, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 8879746159823565694, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
+    - {fileID: 5507654076219778442, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8e167e2dc00ab3f499ad0c33838cda1b, type: 3}

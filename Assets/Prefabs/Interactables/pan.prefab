@@ -66,7 +66,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: aeedad8b2b85d485d83b0304f8e0ce6b, type: 2}
+  - {fileID: 2100000, guid: 1fccc77dce2d244959c5de614dc5f3b1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -104,7 +104,7 @@ GameObject:
   m_Layer: 7
   m_Name: pan
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: -5487077368411116049, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -160,8 +160,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PanInteractable
   meatGO: {fileID: 734177923642924362}
   meatMeshRenderer: {fileID: 9077667941819937527}
-  cookedMeat: {fileID: 2100000, guid: bb94dfbb7615b4f8bb384faedcbc8456, type: 2}
-  rawMeat: {fileID: 2100000, guid: d8414113386a34750bcfc9141f7a9101, type: 2}
+  cookedMeat: {fileID: 2100000, guid: 1fccc77dce2d244959c5de614dc5f3b1, type: 2}
+  rawMeat: {fileID: 2100000, guid: b410686e0e7d64729a44cbdb1141f0a9, type: 2}
   hungerIncrease: 20
 --- !u!1001 &4740868164172082579
 PrefabInstance:

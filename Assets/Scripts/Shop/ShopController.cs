@@ -24,10 +24,11 @@ public class ShopController : MonoBehaviour
     private MoneyController moneyController;
     private GameObject playerGO;
     private Stat hungerStat;
-    private Stat satisfactionStat;
+    // private Stat satisfactionStat;
+    private float actualStat;
 
     private int pageNum;
-    private bool isPaused;
+    public bool isPaused;
     // UnityEvent shopIsOpen;
 
     void Awake()
@@ -38,7 +39,8 @@ public class ShopController : MonoBehaviour
         // Find the player and their stats
         playerGO = GameObject.FindWithTag("Player");
         hungerStat = playerGO.GetComponent<HungerStat>();
-        satisfactionStat = playerGO.GetComponent<SatisfactionStat>();
+        actualStat = hungerStat.statDecrease;
+        // satisfactionStat = playerGO.GetComponent<SatisfactionStat>();
 
         // Separate decor and upgrade items
         // int decorNum = 0;
@@ -65,8 +67,8 @@ public class ShopController : MonoBehaviour
         populateDecor();
 
         // Hide shop when game starts
-        isPaused = true;
-        toggleShop();
+        isPaused = false;
+        ShopOff();
         // if (shopIsOpen == null)
         //     shopIsOpen = new UnityEvent();
 
@@ -79,20 +81,37 @@ public class ShopController : MonoBehaviour
         shopText.text = "Decor Shop";
     }
 
-    public void populateUpgrade()
-    {
-        populateShop(upgradeItems);
-        shopText.text = "Upgrade Shop";
-    }
-
-
     /// <summary>
     /// Called when buttons/ hotkeys are pressed
     /// </summary>
     private void populateShop(List<ShopItem> list)
     {
-        toggleShop();
+        ShopOn();
         loadShopPage(list);
+    }
+
+    /// <summary>
+    /// Is the shop visible or not?
+    /// Pauses game when the player opens the shop
+    /// Does not pause timers on stats
+    /// Toggles mouse cursor as well
+    /// </summary>
+    public void ShopOn()
+    {
+        isPaused = true;
+        gameObject.SetActive(true);
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        crossHairs.SetActive(false);
+    }
+
+    public void ShopOff()
+    {
+        isPaused = false;
+        gameObject.SetActive(false);
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        crossHairs.SetActive(true);
     }
 
     /// <summary>
@@ -101,17 +120,18 @@ public class ShopController : MonoBehaviour
     /// Does not pause timers on stats
     /// Toggles mouse cursor as well
     /// </summary>
-    private void toggleShop()
-    {
-        // Debug.Log("Shop callback called");
-        isPaused = !isPaused;
-        gameObject.SetActive(isPaused);
-        Cursor.lockState = isPaused ? CursorLockMode.None : CursorLockMode.Locked;
-        Cursor.visible = isPaused;
-        crossHairs.SetActive(!isPaused);
-        // if (isPaused == true) Debug.Log("Paused");
-        // else Debug.Log("Unpaused");
-    }
+    // public void toggleShop()
+    // {
+    //     // Debug.Log("Shop callback called");
+    //     isPaused = !isPaused;
+    //     gameObject.SetActive(isPaused);
+    //     Cursor.lockState = isPaused ? CursorLockMode.None : CursorLockMode.Locked;
+    //     Cursor.visible = isPaused;
+    //     crossHairs.SetActive(!isPaused);
+    //     // hungerStat.statDecrease = isPaused ? 0 : actualStat;
+    //     // if (isPaused == true) Debug.Log("Paused");
+    //     // else Debug.Log("Unpaused");
+    // }
 
     /// <summary>
     /// Load shop page, depending on type of shop

@@ -21,6 +21,8 @@ public class DeerInteractable : MonoBehaviour, IInteractable
     private bool doneSpeakingCarry = false;
     private bool doneSpeakingCarrying = false;
 
+    [SerializeField] ParticleSystem sparkles;
+
     void Awake()
     {
         moneyController = GameObject.FindWithTag("MoneyController").GetComponent<MoneyController>();   
@@ -39,7 +41,7 @@ public class DeerInteractable : MonoBehaviour, IInteractable
     }
 
     // interactable
-    public void Hover()
+    public void Hover(Vector3 hitPoint)
     {
         switch (currentState)
         {
@@ -91,7 +93,7 @@ public class DeerInteractable : MonoBehaviour, IInteractable
     }
 
     // interactable
-    public void Interact()
+    public void Interact(Vector3 hitPoint)
     {
         switch (currentState)
         {
@@ -136,6 +138,9 @@ public class DeerInteractable : MonoBehaviour, IInteractable
         // deer dying noises
         soundManager.Playsfx(soundManager.deerDeath);
 
+        // diable sparkles
+        sparkles.Stop();
+
         // assistant
         int val = Random.Range(0, soundManager.deerHit.Length-1);
         soundManager.PlayAssistantVoice(soundManager.deerHit[val]); //audio
@@ -166,15 +171,19 @@ public class DeerInteractable : MonoBehaviour, IInteractable
     /// </summary>
     private void DragDeer()
     {
-        // set dragged dear GO to be true
-        playerMovement.isDraggingDeer = true;
-        playerMovement.deerGO = gameObject;
-        currentState = DeerState.Dragged;
-        deerMesh.SetActive(false);
-        if (!doneSpeaking)
+        // make sure player isnt already carrying deer
+        if (!playerMovement.isDraggingDeer)
         {
-            soundManager.PlayAssistantVoice(soundManager.leather);
-            doneSpeaking = true;
+            // set dragged dear GO to be true
+            playerMovement.isDraggingDeer = true;
+            playerMovement.deerGO = gameObject;
+            currentState = DeerState.Dragged;
+            deerMesh.SetActive(false);
+            if (!doneSpeaking)
+            {
+                soundManager.PlayAssistantVoice(soundManager.leather);
+                doneSpeaking = true;
+            }
         }
     }
 

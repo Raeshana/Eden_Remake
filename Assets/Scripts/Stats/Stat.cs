@@ -28,6 +28,7 @@ public class Stat : MonoBehaviour
 
     /// <summary>
     /// Decrease current stat by 1 every statRate seconds
+    /// Only if the game is not 'paused'
     /// </summary>
     /// <returns></returns>
     private IEnumerator StatCoroutine()
@@ -38,6 +39,9 @@ public class Stat : MonoBehaviour
             statSlider.value = currStat;
             yield return new WaitForSeconds(1f);   
         }
+        
+        // just wait for it to be unpaused
+        // StartCoroutine(StatCoroutine());
     }
 
     /// <summary>

@@ -30,19 +30,27 @@ public class HotKeys : MonoBehaviour
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
 
-        // Press I to open/ close decor shop
-        if (Keyboard.current.iKey.wasPressedThisFrame)
+        // Press P to open/ close decor shop
+        if (Keyboard.current.pKey.wasPressedThisFrame)
         {   
             PlaySound();
-            shopController.populateDecor();
+            if (shopController.isPaused) // shop on
+            {
+                //turn off shop
+                shopController.ShopOff();
+            }
+            else
+            {
+                shopController.populateDecor();
+            }  
         }
 
-        // Press U to open/ close upgrade shop
-        if (Keyboard.current.uKey.wasPressedThisFrame)
-        {   
-            PlaySound();
-            shopController.populateUpgrade();
-        }
+        // // Press U to open/ close upgrade shop
+        // if (Keyboard.current.uKey.wasPressedThisFrame)
+        // {   
+        //     PlaySound();
+        //     shopController.populateUpgrade();
+        // }
     }
 
     private void PlaySound()
@@ -50,8 +58,8 @@ public class HotKeys : MonoBehaviour
         soundManager.Playsfx(soundManager.click);   
     }
 
-    private void OnDisable()
-    {
-        Debug.Log($"{gameObject.name} -> {GetType().Name} was disabled!", this);
-    }
+    // private void OnDisable()
+    // {
+    //     Debug.Log($"{gameObject.name} -> {GetType().Name} was disabled!", this);
+    // }
 }
