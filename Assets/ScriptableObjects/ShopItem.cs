@@ -8,7 +8,7 @@ public class ShopItem : ScriptableObject
     public string itemName;
 
     [Tooltip("Sprite image of the item")]
-    public Image itemImage;
+    public Sprite itemImage;
 
     [Tooltip("Gameobject contianing item's mesh")]
     public GameObject itemGO;
