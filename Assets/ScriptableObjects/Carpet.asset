@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Carpet
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Circular Carpet
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: bb0e8371543394917921234e8106b077, type: 3}
   itemGO: {fileID: 4188716087464262476, guid: e87e45fffa2f4e7418d920a8cc92f99c, type: 3}
   itemCost: 100
   toolTip: Is this a square?

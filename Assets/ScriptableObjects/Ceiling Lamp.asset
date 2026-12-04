@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Ceiling Lamp
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Ceiling Lamp
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 35d1d30aa2ecc4dc0ab141040aabe5ac, type: 3}
   itemGO: {fileID: 8396117017135287293, guid: e579d8bb75883bf45aa1f070a398e75c, type: 3}
   itemCost: 200
   toolTip: 

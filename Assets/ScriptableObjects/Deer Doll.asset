@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Deer Doll
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Deer Doll
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 8b1100ee2963b428a8f171f44c4a6ddf, type: 3}
   itemGO: {fileID: 2433161465957629785, guid: 64c2cf4c18c8ad54581721f28696651d, type: 3}
   itemCost: 50
   toolTip: Oh deer.
