@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Chair
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Chair
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 1a2e34851598b4da6a4fa46006f976cf, type: 3}
   itemGO: {fileID: 7394428417996730810, guid: a1b1e6bc8d4b3e941b73327049a26a5f, type: 3}
   itemCost: 250
   toolTip: Also looks pretty comfy

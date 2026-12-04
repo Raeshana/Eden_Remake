@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Space Stag Head
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Space Stag Head
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 953a16b6199e6412a82ed97a25127c98, type: 3}
   itemGO: {fileID: 1370445500668822886, guid: 95823eff8f481524183adfce16e410a6, type: 3}
   itemCost: 200
   toolTip: Assert dominance
