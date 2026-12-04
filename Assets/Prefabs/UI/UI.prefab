@@ -1828,7 +1828,7 @@ PrefabInstance:
       objectReference: {fileID: 627237268790275522}
     - target: {fileID: 8357268448374778675, guid: f0ab63134cb6b5746acc755184be132e, type: 3}
       propertyPath: shopItems.Array.size
-      value: 21
+      value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 8357268448374778675, guid: f0ab63134cb6b5746acc755184be132e, type: 3}
       propertyPath: 'shopItems.Array.data[0]'
@@ -1914,6 +1914,14 @@ PrefabInstance:
       propertyPath: 'shopItems.Array.data[20]'
       value: 
       objectReference: {fileID: 11400000, guid: d4b8abef01ea4b54d9dc3e0ebdd7b7da, type: 2}
+    - target: {fileID: 8357268448374778675, guid: f0ab63134cb6b5746acc755184be132e, type: 3}
+      propertyPath: 'shopItems.Array.data[21]'
+      value: 
+      objectReference: {fileID: 11400000, guid: f9913dfef6bcb3f499f08ce43cebf8b5, type: 2}
+    - target: {fileID: 8357268448374778675, guid: f0ab63134cb6b5746acc755184be132e, type: 3}
+      propertyPath: 'shopItems.Array.data[22]'
+      value: 
+      objectReference: {fileID: 11400000, guid: b2c3a4d427199504089247c2643dcad3, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:

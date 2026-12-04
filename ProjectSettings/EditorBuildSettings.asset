@@ -17,9 +17,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/IntroScene.unity
     guid: 0f3f1df73ce764e419fc04d4749aa009
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 74ab2991ee31f43b1ba520e60685f258
   - enabled: 1
     path: Assets/Scenes/SampleSceneBackup.unity
     guid: 24e54dbe4db56364f991dc4ed2691bbf

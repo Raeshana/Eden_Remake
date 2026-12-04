@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Poster
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Poster
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 0f42e85d9847847499ff25619ee8bd0a, type: 3}
   itemGO: {fileID: 531697909741899637, guid: a001437f929068b4db7389b14b0b9e76, type: 3}
   itemCost: 50
   toolTip: Cool

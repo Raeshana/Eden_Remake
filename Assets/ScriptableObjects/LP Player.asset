@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LP Player
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: LP Player
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: a11aa98e3ee664e68a66f7b04ee6e9a0, type: 3}
   itemGO: {fileID: 5131719156330630615, guid: a4d6f44a4d358784798dd80ac5bc6ef9, type: 3}
   itemCost: 1000
   toolTip: 

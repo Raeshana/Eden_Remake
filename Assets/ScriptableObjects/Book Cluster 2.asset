@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Book Cluster 2
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Book Cluster 2
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 2173e6ae371584d4bb0bca3b493eebd7, type: 3}
   itemGO: {fileID: 5952253156510794521, guid: 76bbebe10df2d214cb778b6b1277d3dd, type: 3}
   itemCost: 250
   toolTip: 

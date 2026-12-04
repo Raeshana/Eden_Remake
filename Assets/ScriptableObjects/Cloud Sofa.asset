@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Cloud Sofa
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Cloud Sofa
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 487155a6d50c643fba71d0e7119fb872, type: 3}
   itemGO: {fileID: 5359781153044036002, guid: e922eb4e168073b4c8b0274e1f56a8fe, type: 3}
   itemCost: 700
   toolTip: 

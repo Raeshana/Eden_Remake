@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Fancy LP Shelf
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Fancy LP Shelf
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 78db8f4209f1f47bdac00889bc44c76f, type: 3}
   itemGO: {fileID: 3949459725634834106, guid: bcb917310e11e3c42915e0571b38079a, type: 3}
   itemCost: 5000
   toolTip: Also comes stocked!

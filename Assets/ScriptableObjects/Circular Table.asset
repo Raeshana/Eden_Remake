@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Circular Table
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Circular Table
-  itemImage: {fileID: 0}
+  itemImage: {fileID: 21300000, guid: 827191eec5f3443389b5a111e6a29147, type: 3}
   itemGO: {fileID: 7291974720321097634, guid: 182a397a634d51547bb568e866f299d6, type: 3}
   itemCost: 300
   toolTip: 
