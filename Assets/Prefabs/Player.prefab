@@ -173,6 +173,7 @@ MonoBehaviour:
   hand: {fileID: 3781368426778843503}
   shopController: {fileID: 0}
   isPlacing: 0
+  blockPrefab: {fileID: 0}
 --- !u!114 &8033343147367934562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -253,8 +254,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 5, y: 13.06, z: 5}
-  m_Center: {x: 0, y: -4.29, z: 0}
+  m_Size: {x: 5, y: 5, z: 5}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &4059941784321681722
 MonoBehaviour:
   m_ObjectHideFlags: 0
