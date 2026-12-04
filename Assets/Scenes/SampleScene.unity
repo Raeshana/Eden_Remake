@@ -3309,6 +3309,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2853694955285237770, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 69.118065
+      objectReference: {fileID: 0}
+    - target: {fileID: 2853694955285237770, guid: 20c3edded856041ca99f657b1040e788, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.19
       objectReference: {fileID: 0}
@@ -3318,7 +3322,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2853694955285237770, guid: 20c3edded856041ca99f657b1040e788, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -22.73
+      value: -22.721
       objectReference: {fileID: 0}
     - target: {fileID: 2853694955285237770, guid: 20c3edded856041ca99f657b1040e788, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3351,6 +3355,30 @@ PrefabInstance:
     - target: {fileID: 3229517291329260208, guid: 20c3edded856041ca99f657b1040e788, type: 3}
       propertyPath: m_Name
       value: poster
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281149659419422470, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.88677496
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281149659419422470, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.043901674
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281149659419422470, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.88677496
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281149659419422470, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.00081641
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281149659419422470, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281149659419422470, guid: 20c3edded856041ca99f657b1040e788, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00076131
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
