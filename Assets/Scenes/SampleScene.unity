@@ -3238,14 +3238,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5512091151519709072, guid: b6827d8c8d6ac4fccb99273ad20b5785, type: 3}
-      propertyPath: m_Intensity
-      value: 200
-      objectReference: {fileID: 0}
-    - target: {fileID: 7305881771124821672, guid: b6827d8c8d6ac4fccb99273ad20b5785, type: 3}
-      propertyPath: m_Intensity
-      value: 200
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3326,7 +3318,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2853694955285237770, guid: 20c3edded856041ca99f657b1040e788, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -21.58
+      value: -22.73
       objectReference: {fileID: 0}
     - target: {fileID: 2853694955285237770, guid: 20c3edded856041ca99f657b1040e788, type: 3}
       propertyPath: m_LocalRotation.w
