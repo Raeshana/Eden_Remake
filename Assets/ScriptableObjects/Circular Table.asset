@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 69788f4fb6608c74abed2ab039c1ed9c, type: 3}
-  m_Name: Fountain
+  m_Name: Circular Table
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  itemName: Fountain
+  itemName: Circular Table
   itemImage: {fileID: 0}
-  itemCost: 10000
-  toolTip: Yay
+  itemGO: {fileID: 7291974720321097634, guid: 182a397a634d51547bb568e866f299d6, type: 3}
+  itemCost: 300
+  toolTip: 
   isUpgrade: 0
-  saturationModifier: 1
-  satisfactionModifier: 50
+  saturationModifier: 0

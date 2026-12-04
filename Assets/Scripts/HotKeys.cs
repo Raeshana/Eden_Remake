@@ -23,8 +23,8 @@ public class HotKeys : MonoBehaviour
             Debug.Log("Quitting game.");
         }
 
-        // Press R to reload the current scene
-        if (Keyboard.current.rKey.wasPressedThisFrame)
+        // Press X to reload the current scene
+        if (Keyboard.current.xKey.wasPressedThisFrame)
         {
             PlaySound();
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);

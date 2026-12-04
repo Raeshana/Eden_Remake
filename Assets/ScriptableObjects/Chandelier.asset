@@ -15,10 +15,7 @@ MonoBehaviour:
   itemName: Chandelier
   itemImage: {fileID: 0}
   itemGO: {fileID: 4672755797625420958, guid: f2fd3e9b7c04474419155138a194c02c, type: 3}
-  itemPosition: {fileID: 3921495569050029071, guid: b7e34a66c08ffdb49a3d146966599778, type: 3}
-  itemLayer: 
-  itemCost: 500
+  itemCost: 2000
   toolTip: iiiiiiiiii wannnna swiiiiiiiiinnnnnnnggggggggggggg
   isUpgrade: 0
   saturationModifier: 1
-  satisfactionModifier: 50

@@ -60,6 +60,8 @@ MonoBehaviour:
   eat: {fileID: 8300000, guid: 3d85aee2b3b745c4cab85396174daafd, type: 3}
   deerDeath: {fileID: 8300000, guid: c6aec10b733046a4db56b3977dc9bb9e, type: 3}
   ding: {fileID: 8300000, guid: f31274dcb31058140b2bf4be57f51bc0, type: 3}
+  typing: {fileID: 0}
+  furniture: {fileID: 8300000, guid: d79dc9a121bd4f54d90036ea4680936f, type: 3}
   assistantPause: 1
   deerHit:
   - {fileID: 8300000, guid: b9b21e768d9ee064ebb2fa82d2824b72, type: 3}

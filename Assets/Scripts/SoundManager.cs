@@ -20,6 +20,7 @@ public class SoundManager : MonoBehaviour
     public AudioClip deerDeath;
     public AudioClip ding;
     public AudioClip typing;
+    public AudioClip furniture;
 
     [Header("Assistant")]
     [SerializeField] float assistantPause;

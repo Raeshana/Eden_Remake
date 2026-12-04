@@ -23,6 +23,11 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] ShopController shopController;
 
+    [HideInInspector]
+    public bool isPlacing;
+    [HideInInspector]
+    public GameObject blockPrefab;
+
     void Awake()
     {
         // Get reference to shop in scene
@@ -39,6 +44,8 @@ public class PlayerMovement : MonoBehaviour
         //     isShopOpen = new UnityEvent();
 
         // isShopOpen.AddListener(shopController.toggleShop);
+
+        isPlacing = false;
     }  
 
     // update every fixed duration
