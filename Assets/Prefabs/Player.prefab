@@ -169,9 +169,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   isDraggingDeer: 0
   deerGO: {fileID: 0}
-  moveSpeed: 30
+  moveSpeed: 20
   hand: {fileID: 3781368426778843503}
   shopController: {fileID: 0}
+  isPlacing: 0
 --- !u!114 &8033343147367934562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -185,7 +186,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   maxStat: 100
-  statDecrease: 1
+  statDecrease: 0.5
   statSlider: {fileID: 0}
 --- !u!114 &1544845740941312571
 MonoBehaviour:

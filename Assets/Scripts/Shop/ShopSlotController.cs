@@ -24,6 +24,9 @@ public class ShopSlotController : MonoBehaviour, IPointerEnterHandler, IPointerE
     [Header("Shopitem prefab used for debugging")]
     [SerializeField] ShopItem shopItemPopulated;
 
+    [HideInInspector]
+    private PlayerMovement playerMovement;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -39,6 +42,9 @@ public class ShopSlotController : MonoBehaviour, IPointerEnterHandler, IPointerE
 
         // get grid
         grid = GameObject.FindWithTag("Grid").GetComponent<GridInteractable>();
+
+        // player
+        playerMovement = GameObject.FindWithTag("Player").GetComponent<PlayerMovement>();
     }
 
     void Update()
@@ -85,6 +91,8 @@ public class ShopSlotController : MonoBehaviour, IPointerEnterHandler, IPointerE
         // ref bought object
         // grid.cube = shopItemPopulated.itemGO;
         grid.blockPrefab = shopItemPopulated.itemGO;
+
+        playerMovement.blockPrefab = shopItemPopulated.itemGO;
     }
 
     /// <summary>

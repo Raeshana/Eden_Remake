@@ -12,13 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 69788f4fb6608c74abed2ab039c1ed9c, type: 3}
   m_Name: Couch
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
-  itemName: Couch
+  itemName: Circular Sofa
   itemImage: {fileID: 0}
-  itemGO: {fileID: 0}
-  itemPosition: {fileID: 0}
-  itemLayer: 
+  itemGO: {fileID: 5335571036266195395, guid: b897ea4b66d2ad0478882971061960aa, type: 3}
   itemCost: 400
-  toolTip: Like sitting (or napping) on a cloud
+  toolTip: Whee
   isUpgrade: 0
   saturationModifier: 0
-  satisfactionModifier: 0

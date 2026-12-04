@@ -14,11 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Poster
   itemImage: {fileID: 0}
-  itemGO: {fileID: 0}
-  itemPosition: {fileID: 0}
-  itemLayer: 
+  itemGO: {fileID: 531697909741899637, guid: a001437f929068b4db7389b14b0b9e76, type: 3}
   itemCost: 50
   toolTip: Cool
   isUpgrade: 0
   saturationModifier: 0
-  satisfactionModifier: 0

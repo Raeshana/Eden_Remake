@@ -31,10 +31,14 @@ public class ShopController : MonoBehaviour
     public bool isPaused;
     // UnityEvent shopIsOpen;
 
+    private SoundManager soundManager;
+
     void Awake()
     {
         // Find the money controller
         moneyController = GetComponent<MoneyController>();
+
+        soundManager = GameObject.FindWithTag("SoundManager").GetComponent<SoundManager>();
 
         // Find the player and their stats
         playerGO = GameObject.FindWithTag("Player");
@@ -133,6 +137,22 @@ public class ShopController : MonoBehaviour
     //     // else Debug.Log("Unpaused");
     // }
 
+    public void NextPage()
+    {
+        soundManager.Playsfx(soundManager.click);
+        pageNum++;
+        loadShopPage(decorItems);
+    }
+
+    public void BackPage()
+    {
+        soundManager.Playsfx(soundManager.click);
+        if (pageNum > 0) {
+            pageNum--;
+            loadShopPage(decorItems);
+        }
+    }
+
     /// <summary>
     /// Load shop page, depending on type of shop
     /// </summary>
@@ -141,12 +161,15 @@ public class ShopController : MonoBehaviour
     {
         if(list == null) Debug.Log("LIST NULL IN LOAD PAGE");
 
-        for(int i = 0; i < numSlots; i++)
+        for(int i = 0; i < shopItemSlots.Length; i++)
         {
             ShopSlotController shopSlotController = shopItemSlots[i].GetComponent<ShopSlotController>();
-            if (i < list.Count)
+
+            int num = i + (pageNum * shopItemSlots.Length);
+            Debug.Log("i: " + i + " pageNum: " + pageNum + "num: " + num);
+            if (num < list.Count)
             {
-                shopSlotController.populateShopItem(list[i]);   
+                shopSlotController.populateShopItem(list[num]);   
             }
             else
             {

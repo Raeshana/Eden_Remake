@@ -14,11 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShopItem
   itemName: Bed
   itemImage: {fileID: 0}
-  itemGO: {fileID: 919132149155446097, guid: 60a14be8f928d422bbb5332c6d67af48, type: 3}
-  itemPosition: {fileID: 0}
-  itemLayer: 
-  itemCost: 100
+  itemGO: {fileID: 6182326780215208087, guid: 0a9e4618810c769408806c5880ca9d21, type: 3}
+  itemCost: 1000
   toolTip: Looks pretty comfy
-  isUpgrade: 1
+  isUpgrade: 0
   saturationModifier: 1
-  satisfactionModifier: 50

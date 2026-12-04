@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69788f4fb6608c74abed2ab039c1ed9c, type: 3}
+  m_Name: ShopItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShopItem
+  itemName: Desk
+  itemImage: {fileID: 0}
+  itemGO: {fileID: 7556931766249701886, guid: fb3b16929d5ac4c4c8eb616259ad18ca, type: 3}
+  itemCost: 700
+  toolTip: 
+  isUpgrade: 0
+  saturationModifier: 0
