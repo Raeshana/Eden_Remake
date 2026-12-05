@@ -39,6 +39,7 @@ public class GridInteractable : MonoBehaviour, IInteractable
     void Update()
     {
         if (player.isPlacing) currState = state.placeMode;
+        else currState = state.notPlaceMode;
     }
 
     public void EnterPlaceMode()
