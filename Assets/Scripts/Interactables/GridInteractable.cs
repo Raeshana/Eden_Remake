@@ -10,6 +10,7 @@ public class GridInteractable : MonoBehaviour, IInteractable
     }
 
     private string text;
+    public GameObject childObject;
     public GameObject cube, blockPrefab;
     public Grid grid;
     private state currState;
@@ -39,6 +40,7 @@ public class GridInteractable : MonoBehaviour, IInteractable
     void Update()
     {
         if (player.isPlacing) currState = state.placeMode;
+        else currState = state.notPlaceMode;
     }
 
     public void EnterPlaceMode()
@@ -46,6 +48,10 @@ public class GridInteractable : MonoBehaviour, IInteractable
         currState = state.placeMode;
         cube.SetActive(true);
         player.isPlacing = true;
+        if (player.blockPrefab != null)
+        {
+            childObject = Instantiate(player.blockPrefab, cube.transform.position, cube.transform.rotation, cube.transform);
+        }
     }
 
     // Ref https://youtube.com/shorts/VPPRoNW6TQs?si=E6Ad0sVxuwwpvdZ6
@@ -87,13 +93,20 @@ public class GridInteractable : MonoBehaviour, IInteractable
             case state.placeMode:
 
                 cube.SetActive(false);
-                Instantiate(player.blockPrefab, cube.transform.position, Quaternion.identity);
+                Instantiate(player.blockPrefab, cube.transform.position, cube.transform.rotation);
                 text = "Placement successful.";
-                // transition to not place mode
-                currState = state.notPlaceMode;
                 Debug.Log("not in place mode anymore");
                 player.isPlacing = false;
                 soundManager.Playsfx(soundManager.furniture);
+
+                // https://stackoverflow.com/questions/46358717/how-to-loop-through-and-destroy-all-children-of-a-game-object-in-unity
+                while (cube.transform.childCount > 0) {
+                    DestroyImmediate(cube.transform.GetChild(0).gameObject);
+                }
+
+                // transition to not place mode
+                currState = state.notPlaceMode;
+
                 //turn shop back on-- I don't like this
                 // shopController.ShopOn();
                 break;
