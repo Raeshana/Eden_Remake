@@ -879,42 +879,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 140360228913103248, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 2.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 140360228913103248, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 91.9
-      objectReference: {fileID: 0}
-    - target: {fileID: 140360228913103248, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -18.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 1498925561164372424, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -72.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 1498925561164372424, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 24.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 1498925561164372424, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -27.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 1722785244102627246, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 19.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 1722785244102627246, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 23.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 1722785244102627246, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 36.4
-      objectReference: {fileID: 0}
     - target: {fileID: 3636768985995085660, guid: d03eb667de0266145a5b95eecac15034, type: 3}
       propertyPath: shopController
       value: 
@@ -923,22 +887,6 @@ PrefabInstance:
       propertyPath: shopController
       value: 
       objectReference: {fileID: 1262202854}
-    - target: {fileID: 4083147550315461358, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 22.96
-      objectReference: {fileID: 0}
-    - target: {fileID: 5405345853305803524, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -76.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 5405345853305803524, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 24.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 5405345853305803524, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -9.5
-      objectReference: {fileID: 0}
     - target: {fileID: 5725722808424073896, guid: d03eb667de0266145a5b95eecac15034, type: 3}
       propertyPath: shopController
       value: 
@@ -950,26 +898,6 @@ PrefabInstance:
     - target: {fileID: 7676307272068366692, guid: d03eb667de0266145a5b95eecac15034, type: 3}
       propertyPath: m_Name
       value: Scene objects
-      objectReference: {fileID: 0}
-    - target: {fileID: 7779788263209388487, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 46.9
-      objectReference: {fileID: 0}
-    - target: {fileID: 7779788263209388487, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -98.6
-      objectReference: {fileID: 0}
-    - target: {fileID: 8255548482787250019, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -45.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 8255548482787250019, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 21.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8255548482787250019, guid: d03eb667de0266145a5b95eecac15034, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 44.3
       objectReference: {fileID: 0}
     - target: {fileID: 8993282262570067041, guid: d03eb667de0266145a5b95eecac15034, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1012,7 +940,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8755647084106694181, guid: d03eb667de0266145a5b95eecac15034, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d03eb667de0266145a5b95eecac15034, type: 3}

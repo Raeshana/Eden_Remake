@@ -86,13 +86,12 @@ public class ShopSlotController : MonoBehaviour, IPointerEnterHandler, IPointerE
         shopController.ShopOff();
 
         // turn on grid 
+        playerMovement.blockPrefab = shopItemPopulated.itemGO;
         grid.EnterPlaceMode();
         
         // ref bought object
         // grid.cube = shopItemPopulated.itemGO;
         grid.blockPrefab = shopItemPopulated.itemGO;
-
-        playerMovement.blockPrefab = shopItemPopulated.itemGO;
     }
 
     /// <summary>
